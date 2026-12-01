@@ -1,0 +1,28 @@
+# NativeGut Simple Dog Guide
+
+> Friendly, independent guide to NativeGut, a digestive scoop for dogs, written for everyday owners. Affiliate-supported; not the brand or a seller. Facts checked 1 December 2026.
+
+## Key facts
+- A scoop sprinkled on dog food; 30 per jar; amount per the jar.
+- Allergens could not be checked online.
+- Bought from the company's website.
+- Money-back window: 60 days; owners pay to post jars back.
+- No study on this exact finished scoop was found.
+- Prices per order page: One Jar for Your Pup $69/bottle, total $69 ($9.99 delivery), Six-Jar Pup Pack $39/bottle, total $234 (Free delivery and 2 free ebooks), Three-Jar Pup Pack $59/bottle, total $177 (Free delivery and 1 free ebook)
+- Seller guarantee: 60 days (seller terms apply)
+- Sold through the official website; BuyGoods is the retailer
+
+## Main pages
+- [Home](https://native-gut-en.vercel.app/): overview and product information
+- [Benefits](https://native-gut-en.vercel.app/#benefits)
+- [How It Works](https://native-gut-en.vercel.app/#how-it-works)
+- [Ingredients](https://native-gut-en.vercel.app/#ingredients)
+- [Pricing](https://native-gut-en.vercel.app/#pricing)
+- [FAQ](https://native-gut-en.vercel.app/#faqs)
+- [Sources](https://native-gut-en.vercel.app/#sources): educational resources
+- [Privacy Policy](https://native-gut-en.vercel.app/privacy-policy/)
+- [Terms of Use](https://native-gut-en.vercel.app/terms-of-use/)
+- [FDA Disclaimer](https://native-gut-en.vercel.app/fda-disclaimer/)
+- [Affiliate Disclosure](https://native-gut-en.vercel.app/affiliate-disclosure/)
+- [Shipping Policy](https://native-gut-en.vercel.app/shipping-policy/)
+- [Refund Policy](https://native-gut-en.vercel.app/refund-policy/)
